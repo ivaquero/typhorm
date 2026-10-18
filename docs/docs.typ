@@ -1,6 +1,6 @@
 #import "@preview/typhorm:0.1.0": *
 #import "@local/typhorm:0.1.0": *
-#import "@preview/codly:1.3.0": codly, codly-init
+#import "@preview/codly:2.0.0": codly, codly-init
 
 #let code-block-style(body) = {
   codly(
